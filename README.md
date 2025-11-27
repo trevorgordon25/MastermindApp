@@ -1,2 +1,2 @@
 # MastermindApp
-A full Android Mastermind App
+A full Mastermind Android App
